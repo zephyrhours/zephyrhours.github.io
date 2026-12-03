@@ -2,7 +2,7 @@
 
 Zengfu Hou (侯增福) · Lecturer, School of Information and Electrical Engineering, Hebei University of Engineering
 
-Research interests: pattern recognition and hyperspectral image processing, including anomaly detection, target detection, change detection, object tracking, and image quality assessment.
+Research interests: pattern recognition and hyperspectral image processing, including anomaly detection, target detection, change detection, object tracking, infrared small target detection, and image quality assessment.
 
 - Website: [https://zephyrhours.github.io/](https://zephyrhours.github.io/)
 - Chinese blog: [https://blog.csdn.net/NBDwo](https://blog.csdn.net/NBDwo)
@@ -15,7 +15,7 @@ Full details are maintained on the [About page](about.html); this file is a syno
 
 I received my Ph.D. from Beijing Institute of Technology (BIT) in June 2023, majoring in Information and Communication Engineering. From July 2023 to June 2025, I was employed by Beijing Honor Terminal Co., Ltd. as a senior engineer in graphics and image algorithm. I am currently a lecturer at the School of Information and Electrical Engineering, Hebei University of Engineering (HUE).
 
-My research interests are pattern recognition and hyperspectral image processing, including anomaly detection, target detection, change detection and object tracking, and image quality assessment.
+My research interests are pattern recognition and hyperspectral image processing, including anomaly detection, target detection, change detection, object tracking, infrared small target detection, and image quality assessment.
 
 ## Journal Publications
 
