@@ -1,79 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
-
-  <title>Zengfu Hou - Post</title>
-
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom fonts for this template -->
-  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
-  <link href='https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
-  <link href='https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/css'>
-
-  <!-- Custom styles for this template -->
-  <link href="css/clean-blog.min.css" rel="stylesheet">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to read remote sensing images in Python with the GDAL library.">
+  <meta name="author" content="Zengfu Hou">
+  <link rel="canonical" href="https://zephyrhours.github.io/post4.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Using GDAL Library in Python to Read Remote Sensing Image">
+  <meta property="og:description" content="How to read remote sensing images in Python with the GDAL library.">
+  <meta property="og:url" content="https://zephyrhours.github.io/post4.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>Reading Remote Sensing Images with GDAL in Python | Zengfu Hou</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-  <!-- Navigation -->
-  <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">Zengfu. Hou</a>
-      <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-        Menu
-        <i class="fas fa-bars"></i>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ml-auto">
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="about.html">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="sources.html">Sources</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="contact.html">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Page Header -->
-  <header class="masthead" style="background-image: url('img/post-bg.jpg')">
-    <div class="overlay"></div>
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12 col-md-12 mx-auto">
-          <div class="post-heading">
-            <h1>Using GDAL Library in Python to Read Remote Sensing Image</h1>
-            <span class="meta">Posted by
-              <a href="https://zephyrhours.github.io/">Zengfu Hou</a>
-              on March 07, 2021</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Post Content -->
-  <article>
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12 col-md-12 mx-auto">
+<div class="topbar"><div class="wrap"><a class="brand" href="index.html">Zengfu Hou</a><div class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="sources.html">Resources</a><a href="contact.html">Contact</a></div></div></div>
+<div class="page-head"><div class="wrap"><h1>Using GDAL Library in Python to Read Remote Sensing Image</h1><p class="subtitle">Posted by Zengfu Hou</p></div></div>
+<div class="wrap">
+<div class="container">
+      <p><a class="post-back" href="sources.html#tutorials">&larr; Back to tutorials</a></p>
+      <div>
+        <div>
              <p><b>Welcome to exchange and study！</b></p>
             <hr>
 <p>With the popularity of python, it has become a trend to use Python for remote sensing image processing. There are many excellent libraries under python, which make it easy for researchers to start. Next, the author gives a brief introduction to GDAL library which is often used in Python reading of remote sensing image, so as to help beginners get started quickly.</p>
@@ -97,7 +49,7 @@ print ds.RasterCount
 </pre> 
 
 <p>The operation results is as follows：</p>
-<img class="img-fluid" src="img/post4/post4-1.png">
+<img class="img-fluid" src="img/post4/post4-1.png" alt="GDAL Python tutorial screenshot 1" loading="lazy">
 
             
 <h2 class="section-heading">2. Using the GDAL library to read remote sensing image file</h2>
@@ -133,7 +85,7 @@ data=band.ReadRaster(0,0,ds.RasterXSize,1,ds.RasterXSize,1,band.DataType)
 </pre> 
 
 <p>The operation results is as follows：</p>
-<img class="img-fluid" src="img/post4/post4-2.png">      
+<img class="img-fluid" src="img/post4/post4-2.png" alt="GDAL Python tutorial screenshot 2" loading="lazy">      
             
             
             
@@ -161,7 +113,7 @@ plt.show()
 </pre> 
 
 <p>The operation results is as follows：</p>
-<img class="img-fluid" src="img/post4/post4-3.png">              
+<img class="img-fluid" src="img/post4/post4-3.png" alt="GDAL Python tutorial screenshot 3" loading="lazy">              
             
             
 <h2 class="section-heading">4. Various function descriptions in GDAL Library</h2>
@@ -176,7 +128,7 @@ print dateset.GetDescription()
 </pre> 
 
 <p>The operation results is as follows：</p>
-<img class="img-fluid" src="img/post4/post4-4.png">               
+<img class="img-fluid" src="img/post4/post4-4.png" alt="GDAL Python tutorial screenshot 4" loading="lazy">               
             
  <p>The image description here is the path name of the image. Different datasets may have different descriptions.</p>           
 
@@ -197,7 +149,7 @@ print ds.RasterXSize
 print ds.RasterYSize
 </pre>            
 <p>The operation results is as follows：</p>
-<img class="img-fluid" src="img/post4/post4-5.png">               
+<img class="img-fluid" src="img/post4/post4-5.png" alt="GDAL Python tutorial screenshot 5" loading="lazy">               
             
  <ul>
  <li>ReadRaster: 读取图像数据(以二进制的形式)</li>  
@@ -210,7 +162,7 @@ help(ds.ReadRaster)
 help(ds.ReadAsArray)
 </pre>              
             
-<img class="img-fluid" src="img/post4/post4-5.png">    
+<img class="img-fluid" src="img/post4/post4-5.png" alt="GDAL Python tutorial screenshot 5" loading="lazy">    
 <p>These two functions are very important. They read the image data directly.</p>
             
  <b>eg.4.</b>       
@@ -222,13 +174,13 @@ print ds.ReadAsArray(1,1,3,3)
 </pre>           
             
 <p>The operation results is as follows：</p>
-<img class="img-fluid" src="img/post4/post4-6.png">     
+<img class="img-fluid" src="img/post4/post4-6.png" alt="GDAL Python tutorial screenshot 6" loading="lazy">     
             
 <p>It can be seen that after reading the image data in matrix format, six three row and three column matrices will be output, each matrix represents a band, so we can read out the data in the image that is located at 1,1, width with 3 and height with3.</p>          
             
             
  <b>eg.5. The display precision of matrix  </b>
-<img class="img-fluid" src="img/post4/post4-7.png">     
+<img class="img-fluid" src="img/post4/post4-7.png" alt="GDAL Python tutorial screenshot 7" loading="lazy">     
  <pre class="sh_python">
 #from __future__ import division
 from osgeo import gdal
@@ -266,7 +218,7 @@ print '(b4-b3)/(b4+b3)=',b12
 </pre>            
              
  <p>The operation results is as follows：</p>
-<img class="img-fluid" src="img/post4/post4-8.png">               
+<img class="img-fluid" src="img/post4/post4-8.png" alt="GDAL Python tutorial screenshot 8" loading="lazy">               
             
 <p>It can be seen that the output (b4-b3) / (B4 + B3) final results are all 0, while the values in B1, B2, etc. are integer type, so they are also integer type when running division. Therefore, the following print output value is 0.</p>
 <p>The solution to this situation is: write <b>from __future__ import division </b>at the beginning of the file. After adding the above sentence, let’s look at the running results:</p>
@@ -307,10 +259,10 @@ print 'b4+b3=',b4+b3
 print '(b4-b3)/(b4+b3)=',b12
 </pre>            
 
-<img class="img-fluid" src="img/post4/post4-9.png">               
+<img class="img-fluid" src="img/post4/post4-9.png" alt="GDAL Python tutorial screenshot 9" loading="lazy">               
 <p>You can see that the decimal places are displayed, and the results are shown as follows:</p>
             
-<img class="img-fluid" src="img/post4/post4-10.png">              
+<img class="img-fluid" src="img/post4/post4-10.png" alt="GDAL Python tutorial screenshot 10" loading="lazy">              
 <p>As can be seen from the above figure, since the numbers after NDVI are all between 0 and 1, it is obvious that the image difference is large when it is used for image display.</p>                    
             
 
@@ -318,29 +270,7 @@ print '(b4-b3)/(b4+b3)=',b12
         </div>
       </div>
     </div>
-  </article>
-
-  <hr>
-
-   <!-- Footer --> <!-- 脚注-->
-  <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-12 col-md-12 mx-auto">
-            
-          <p class="copyright text-muted">Copyright &copy; zephyrhours.github.io 2021-2023</p>
-        </div>
-      </div>
-    </div>
-  </footer>
-      
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Custom scripts for this template -->
-  <script src="js/clean-blog.min.js"></script>
-
+</div>
+<footer class="site-footer"><div class="wrap">Zengfu Hou &middot; &copy; 2021&ndash;2026. All rights reserved.</div></footer>
 </body>
-
 </html>

@@ -4,37 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Contact Zengfu Hou - Email, GitHub, and CSDN.">
-  <title>Contact | Zengfu Hou</title>
+  <link rel="canonical" href="https://zephyrhours.github.io/contact.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Zengfu Hou">
+  <meta property="og:description" content="Contact Zengfu Hou - Email, GitHub, and CSDN.">
+  <meta property="og:url" content="https://zephyrhours.github.io/contact.html">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>Contact | Zengfu Hou</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- Navigation -->
-  <nav class="navbar scrolled" id="navbar">
-    <div class="nav-container">
-      <a class="nav-brand" href="index.html">Zengfu. Hou</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="sources.html">Resources</a></li>
-        <li><a href="contact.html" class="active">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- Page Header -->
-  <header class="page-header">
-    <h1>Contact Me</h1>
-    <p class="subtitle">Get in Touch</p>
-  </header>
-
-  <!-- Main Content -->
-  <main>
-    <section class="section">
+<div class="topbar"><div class="wrap"><a class="brand" href="index.html">Zengfu Hou</a><div class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="sources.html">Resources</a><a href="contact.html" class="active">Contact</a></div></div></div>
+<div class="page-head"><div class="wrap"><h1>Contact Me</h1><p class="subtitle">Get in Touch</p></div></div>
+<div class="wrap">
+<section class="section">
       <div class="container">
         <p style="max-width:700px; margin:0 auto 2.5rem; text-align:center; color:var(--color-text-light); font-size:1.05rem;">
           Want to get in touch? If you have any questions about my research or would like to collaborate, feel free to reach out through any of the channels below.
@@ -67,38 +54,7 @@
         </div>
       </div>
     </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2021&ndash;2026 Zengfu Hou. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
-
-  <script>
-    var toggle = document.getElementById('navToggle');
-    var links = document.getElementById('navLinks');
-    toggle.addEventListener('click', function() { links.classList.toggle('open'); });
-
-    var navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', function() {
-      navbar.classList.toggle('scrolled', window.scrollY > 50);
-    });
-
-    var btn = document.getElementById('backToTop');
-    window.addEventListener('scroll', function() {
-      btn.classList.toggle('visible', window.scrollY > 400);
-    });
-    btn.addEventListener('click', function() {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    document.querySelectorAll('.nav-links a').forEach(function(item) {
-      item.addEventListener('click', function() { links.classList.remove('open'); });
-    });
-  </script>
+</div>
+<footer class="site-footer"><div class="wrap">Zengfu Hou &middot; &copy; 2021&ndash;2026. All rights reserved.</div></footer>
 </body>
 </html>

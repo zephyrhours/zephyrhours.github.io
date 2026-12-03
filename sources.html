@@ -4,37 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Datasets and codes shared by Zengfu Hou for hyperspectral image processing research.">
-  <title>Resources | Zengfu Hou</title>
+  <link rel="canonical" href="https://zephyrhours.github.io/sources.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Resources | Zengfu Hou">
+  <meta property="og:description" content="Datasets and codes shared by Zengfu Hou for hyperspectral image processing research.">
+  <meta property="og:url" content="https://zephyrhours.github.io/sources.html">
+  <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <title>Resources | Zengfu Hou</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- Navigation -->
-  <nav class="navbar scrolled" id="navbar">
-    <div class="nav-container">
-      <a class="nav-brand" href="index.html">Zengfu. Hou</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="sources.html" class="active">Resources</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- Page Header -->
-  <header class="page-header">
-    <h1>Resources</h1>
-    <p class="subtitle">Datasets &amp; Open-Source Codes</p>
-  </header>
-
-  <!-- Main Content -->
-  <main>
-    <!-- Datasets -->
+<div class="topbar"><div class="wrap"><a class="brand" href="index.html">Zengfu Hou</a><div class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="sources.html" class="active">Resources</a><a href="contact.html">Contact</a></div></div></div>
+<div class="page-head"><div class="wrap"><h1>Resources</h1><p class="subtitle">Datasets &amp; Open-Source Codes</p></div></div>
+<div class="wrap">
+<!-- Datasets -->
     <section class="section">
       <div class="container">
         <h2 class="section-title">Datasets</h2>
@@ -77,7 +64,7 @@
     </section>
 
     <!-- Codes -->
-    <section class="section" style="background: #f0f3f7;">
+    <section class="section">
       <div class="container">
         <h2 class="section-title">Open-Source Codes</h2>
 
@@ -202,44 +189,47 @@
       </div>
     </section>
 
+    <!-- Tutorials -->
+    <section class="section" id="tutorials">
+      <div class="container">
+        <h2 class="section-title">Tutorials</h2>
+        <p>Technical notes originally published on this site. These pages now share the same layout as the rest of the site.</p>
+        <div class="source-grid mt-2">
+          <div class="source-card">
+            <div class="sc-category">Toolchain</div>
+            <h3>OpenCV 3.4.1 and Visual Studio 2017</h3>
+            <p>A detailed installation and configuration guide for OpenCV 3.4.1 with Visual Studio 2017.</p>
+            <div class="sc-links"><a href="post1.html">Read tutorial &rarr;</a></div>
+          </div>
+          <div class="source-card">
+            <div class="sc-category">Remote Sensing</div>
+            <h3>Automatic HDR Generation in MATLAB</h3>
+            <p>MATLAB program for automatically generating an HDR file when saving a remote sensing image.</p>
+            <div class="sc-links"><a href="post3.html">Read tutorial &rarr;</a></div>
+          </div>
+          <div class="source-card">
+            <div class="sc-category">Remote Sensing</div>
+            <h3>Reading Remote Sensing Images with GDAL</h3>
+            <p>Using the GDAL library in Python to read remote sensing images.</p>
+            <div class="sc-links"><a href="post4.html">Read tutorial &rarr;</a></div>
+          </div>
+          <div class="source-card">
+            <div class="sc-category">Visualization</div>
+            <h3>Normal Distribution Curve in MATLAB</h3>
+            <p>Drawing a normal distribution curve and its confidence interval with MATLAB.</p>
+            <div class="sc-links"><a href="post5.html">Read tutorial &rarr;</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Note -->
     <section class="section">
       <div class="container text-center">
         <p class="text-muted">If any links are not available, please <a href="contact.html">contact me</a> by email.</p>
       </div>
     </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; 2021&ndash;2026 Zengfu Hou. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
-
-  <script>
-    var toggle = document.getElementById('navToggle');
-    var links = document.getElementById('navLinks');
-    toggle.addEventListener('click', function() { links.classList.toggle('open'); });
-
-    var navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', function() {
-      navbar.classList.toggle('scrolled', window.scrollY > 50);
-    });
-
-    var btn = document.getElementById('backToTop');
-    window.addEventListener('scroll', function() {
-      btn.classList.toggle('visible', window.scrollY > 400);
-    });
-    btn.addEventListener('click', function() {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    document.querySelectorAll('.nav-links a').forEach(function(item) {
-      item.addEventListener('click', function() { links.classList.remove('open'); });
-    });
-  </script>
+</div>
+<footer class="site-footer"><div class="wrap">Zengfu Hou &middot; &copy; 2021&ndash;2026. All rights reserved.</div></footer>
 </body>
 </html>
