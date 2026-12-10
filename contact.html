@@ -16,6 +16,61 @@
   <title>Contact | Zengfu Hou</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <style>
+    .map-row {
+      margin-top: 1.2rem;
+      padding: 1.2rem;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      text-align: center;
+    }
+    .map-frame {
+      width: 100%;
+      height: 280px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+    #contactMap {
+      width: 100%;
+      height: 100%;
+      background: var(--bg);
+    }
+    .leaflet-container {
+      font-family: 'Source Sans Pro', Arial, sans-serif;
+    }
+    .leaflet-popup-content-wrapper, .leaflet-popup-tip {
+      background: var(--panel);
+      color: var(--ink);
+    }
+    .leaflet-popup-content {
+      margin: .7rem .9rem;
+      font-size: .88rem;
+      line-height: 1.5;
+    }
+    .leaflet-container a.leaflet-popup-close-button {
+      color: var(--muted);
+    }
+    .leaflet-control-attribution {
+      background: rgba(15, 23, 33, .82) !important;
+      color: var(--muted) !important;
+      font-size: .68rem !important;
+    }
+    .leaflet-control-attribution a {
+      color: var(--accent) !important;
+    }
+    .map-caption {
+      margin: .85rem 0 0;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+    @media (max-width: 760px) {
+      .map-frame { height: 240px; }
+    }
+  </style>
 </head>
 <body>
 <div class="topbar"><div class="wrap"><a class="brand" href="index.html">Zengfu Hou</a><div class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="sources.html">Resources</a><a href="contact.html" class="active">Contact</a></div></div></div>
@@ -30,7 +85,8 @@
           <div class="contact-card">
             <span class="cc-icon">&#9993;</span>
             <h3>Email</h3>
-            <p><a href="http://scr.im/hzfrs">z...@1...6.com</a></p>
+            <p><a href="http://scr.im/hzfrs">z...@1...6.com</a> <span style="font-size:0.8rem; color:var(--muted);">(Primary email)</span></p>
+            <p><a href="https://scr.im/7zk0tu9">h...@//h...u.cn/</a> <span style="font-size:0.8rem; color:var(--muted);">(Affiliation email)</span></p>
             <p style="font-size:0.8rem; color:var(--color-text-muted);">Click to reveal full address</p>
           </div>
           <div class="contact-card">
@@ -52,9 +108,38 @@
             <p style="font-size:0.8rem; color:var(--color-text-muted);">Publications and citations</p>
           </div>
         </div>
+        <div class="map-row" aria-label="Address map">
+          <div class="map-frame">
+            <div id="contactMap" role="application" aria-label="Interactive map showing No. 19 Taiji Road, Handan Economic and Technological Development Zone, Hebei Province, China" title="Click the marker for the full address"></div>
+          </div>
+          <p class="map-caption"><a href="https://uri.amap.com/marker?position=114.597037,36.655406&amp;name=No.%2019%20Taiji%20Road%2C%20Handan%20Economic%20and%20Technological%20Development%20Zone%2C%20Hebei%20Province%2C%20China&amp;src=zephyrhours.github.io&amp;coordinate=gaode&amp;callnative=0" target="_blank" rel="noopener">No. 19 Taiji Road, Handan Economic and Technological Development Zone, Hebei Province, China</a></p>
+        </div>
       </div>
     </section>
 </div>
 <footer class="site-footer"><div class="wrap">Zengfu Hou &middot; &copy; 2021&ndash;2026. All rights reserved.</div></footer>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script>
+  (function () {
+    if (!window.L) return;
+    var latlng = [36.655406, 114.597037];
+    var map = L.map('contactMap', {
+      center: latlng,
+      zoom: 15,
+      zoomControl: true,
+      scrollWheelZoom: false
+    });
+    L.tileLayer('https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}', {
+      subdomains: ['1', '2', '3', '4'],
+      maxZoom: 18,
+      attribution: 'Tiles &copy; <a href="https://www.amap.com/" target="_blank" rel="noopener">AutoNavi</a>'
+    }).addTo(map);
+    L.marker(latlng)
+      .addTo(map)
+      .bindPopup('No. 19 Taiji Road<br>Handan Economic and Technological Development Zone<br>Hebei Province, China')
+      .openPopup();
+    window.setTimeout(function () { map.invalidateSize(); }, 0);
+  })();
+</script>
 </body>
 </html>
